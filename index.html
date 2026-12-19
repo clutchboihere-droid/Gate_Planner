@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>GATE 2027 Planner</title>
+<meta name="claude:search" content="A GATE 2027 study planner for Mechanical and Aerospace Engineering. Learn every topic from 21 December to 23 January, then revision rounds and full mock tests until the exam on 16 February. It has a daily timetable with breaks, tick-lists, a calendar, syllabus sections, one-shot lecture link slots and a progress tracker that can be shared on WhatsApp.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:rgba(8,12,40,.55);--cd:rgba(18,27,66,.74);--ink:#e9eefc;--mu:#a3b2d8;--ln:rgba(160,180,255,.2);--hero:rgba(40,58,130,.72);--ok:#4ade80;--me:#fb923c;--ae:#38bdf8;--ma:#4ade80;--rv:#c4b5fd;--wa:#2dd4bf;--ts:#f472b6;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:12px 12px 110px}
+h1,h2,.big{font-family:Georgia,"Iowan Old Style",serif}h2{font-size:17px;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+.hero{background:var(--hero);color:#fff;border-radius:22px;padding:16px 16px 12px}
+.top{display:flex;justify-content:space-between;align-items:flex-end}
+.big{font-size:46px;line-height:1;font-weight:700}.top span{opacity:.8;font-size:13px}.rt{text-align:right}.rt b{font-size:24px;display:block}
+.tl{display:flex;gap:3px;height:12px;position:relative;margin-top:14px}
+.tl i{border-radius:6px}.s1{background:#7c88f2}.s2{background:#f4b63f}.s3{background:#ffd84d}
+.tl u{position:absolute;top:-5px;width:4px;height:22px;background:#fff;border-radius:3px;margin-left:-2px}
+.tll{display:flex;gap:3px;font-size:11px;opacity:.85;margin-top:5px}.tll span{overflow:hidden;white-space:nowrap}
+.dn{display:flex;align-items:center;gap:10px;margin:14px 0 8px}
+.dn>div{flex:1;text-align:center}.dn b{display:block;font-size:17px}
+.dn>button{width:42px;height:42px;border-radius:14px;border:1px solid var(--ln);background:var(--cd);font-size:22px}
+.dn>button:disabled{opacity:.3}
+.pb{display:inline-block;margin-top:3px;padding:2px 10px;border-radius:20px;font-size:12px;font-weight:600;color:#fff;background:var(--pc)}
+.p-L{--pc:#4f5bd5}.p-R{--pc:#c26a05}.p-M,.p-W{--pc:#cf2171}.p-F{--pc:#0d9488}.p-X{--pc:#a87a06}
+.jmp{display:block;margin:0 auto 8px;border:1px solid var(--ac,#4f5bd5);border-radius:20px;background:none;padding:5px 14px;color:#4f5bd5;font-weight:600}
+.card{background:var(--cd);border:1px solid var(--ln);border-radius:18px;padding:14px;margin-bottom:12px}
+.mu{color:var(--mu);font-size:13px}.row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:8px 0 5px}
+.bar{height:8px;border-radius:8px;background:rgba(127,127,127,.22);overflow:hidden}.bar i{display:block;height:100%;border-radius:8px;background:var(--c,var(--ok))}
+.goals{display:grid;gap:8px;margin:0 0 12px}
+.g{background:var(--cd);border:1px solid var(--ln);border-left:6px solid var(--c);border-radius:6px 16px 16px 6px;padding:9px 12px}
+.g small{color:var(--c);font-weight:700;font-size:12px;display:block}.g b{display:block;font-size:16px}.g span{color:var(--mu);font-size:13.5px}
+.k-me{--c:var(--me)}.k-ae{--c:var(--ae)}.k-ma{--c:var(--ma)}.k-rv{--c:var(--rv)}.k-ts{--c:var(--ts)}.k-wa{--c:var(--wa)}
+.gh{margin:16px 4px 6px;font-weight:700;font-size:13px;color:var(--mu)}
+.t{display:flex;gap:12px;align-items:flex-start;background:var(--cd);border:1px solid var(--ln);border-radius:16px;padding:11px;margin-bottom:7px}
+.t.now{border-color:var(--c);box-shadow:0 0 0 2px var(--c)}
+.t>div{flex:1;min-width:0}.t b{display:block}.t small{display:block;color:var(--mu)}.t em{font-style:normal;font-size:12px;color:var(--c);font-weight:600}
+.t.dn2{opacity:.6}.t.dn2 b{text-decoration:line-through}
+.ck{flex:0 0 32px;height:32px;border:2.5px solid var(--c);border-radius:10px;background:transparent;color:#fff;font-size:18px;font-weight:700;line-height:1}
+.dn2 .ck{background:var(--c)}.ck2{flex:0 0 32px;text-align:center;color:var(--mu)}
+.m{display:flex;gap:10px;font-size:12.5px;color:var(--mu);padding:3px 10px}.m.cls{color:var(--ink);font-weight:700;background:var(--cd);border:1px dashed var(--mu);border-radius:12px;padding:8px 10px;margin:4px 0}
+.m span:first-child{flex:0 0 84px}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:8px}
+textarea{min-height:90px}.lk{display:flex;gap:8px;align-items:center;margin-top:6px}.lk a{white-space:nowrap}
+a{color:#4f5bd5;font-weight:600}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:8px}.cal small{text-align:center;color:var(--mu);font-size:11px}
+.c,.x{aspect-ratio:1;border-radius:11px;display:flex;align-items:flex-start;justify-content:flex-start;padding:5px 0 0 7px;font-size:13px;position:relative}
+.x{color:var(--mu);opacity:.35}
+.c{border:1.5px solid transparent;background:color-mix(in srgb,var(--pc) 16%,var(--cd))}
+.c::after{content:"";position:absolute;left:5px;right:5px;bottom:4px;height:4px;border-radius:3px;background:linear-gradient(90deg,var(--ok) var(--f),rgba(127,127,127,.25) var(--f))}
+.c.sel{background:var(--pc);color:#fff}.c.td{border-color:var(--ink)}
+.lg{display:flex;flex-wrap:wrap;gap:6px}.lg span{font-size:12px;padding:2px 10px;border-radius:20px;color:#fff;background:var(--pc)}
+.seg{display:flex;gap:4px;background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:4px;margin-bottom:12px}
+.seg button{flex:1;border:0;background:none;border-radius:10px;padding:8px}.seg .on{background:var(--ink);color:var(--bg)}
+.pr{display:flex;gap:10px;width:100%;text-align:left;border:0;border-top:1px solid var(--ln);background:none;padding:9px 2px;align-items:flex-start}
+.pr b{flex:0 0 66px;font-size:13px}.pr b small{display:block;color:var(--mu);font-weight:400}.pr span{flex:1}.pr i{font-style:normal;color:var(--ok);font-weight:700}.pr.d span{opacity:.5}
+.wk{display:flex;gap:6px;align-items:flex-end;height:90px}.wk div{flex:1;text-align:center;font-size:11px;color:var(--mu)}.wk i{display:block;background:var(--ok);border-radius:6px 6px 2px 2px;min-height:3px;margin-bottom:3px}
+.btn{display:inline-block;border:0;border-radius:12px;background:var(--wa);color:#fff;padding:10px 14px;font-weight:600;text-decoration:none;margin:8px 8px 0 0}.btn.g2{background:var(--ink);color:var(--bg)}
+.nav{position:fixed;left:0;right:0;bottom:0;background:var(--cd);border-top:1px solid var(--ln);padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));z-index:5}
+.nav div{display:flex;max-width:720px;margin:0 auto}.nav button{flex:1;border:0;background:none;padding:5px 0;font-size:12px;color:var(--mu)}.nav button span{display:block;font-size:21px}.nav .on{color:var(--ink);font-weight:700}
+html{background:#070b24}body{background:transparent}main{position:relative;z-index:1}
+.card,.t,.g,.hero,.seg,.dn>button{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+a,.jmp{color:#aab6ff}.jmp{border-color:#aab6ff}.seg .on,.btn.g2{background:#aab6ff;color:#0a1030}
+.nav{background:rgba(8,13,44,.9)}.nav button{padding:13px 0;font-size:14px}.nav .on{color:#fff;box-shadow:inset 0 3px 0 #aab6ff}
+#sky{position:fixed;inset:0;z-index:0;overflow:hidden;background:linear-gradient(180deg,#040820 0%,#0c1650 50%,#2a2a72 78%,#c9785a 100%)}
+.moon{position:absolute;top:8%;left:12%;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffbe8,#e3d9b4);box-shadow:0 0 44px 12px rgba(255,244,200,.22)}
+.hills{position:absolute;left:0;bottom:0;width:100%;height:130px}
+#st i{position:absolute;border-radius:50%;background:#fff;opacity:.85;animation:tw 3.5s ease-in-out infinite}
+#st b{position:absolute;top:-90px;width:1.5px;height:70px;background:linear-gradient(transparent,rgba(255,255,255,.85));opacity:0}
+.burn #st b{opacity:.55;animation:fall .9s linear infinite}
+@keyframes tw{50%{opacity:.15}}@keyframes fall{to{transform:translateY(120vh)}}
+#rk{position:fixed;right:14px;bottom:calc(78px + env(safe-area-inset-bottom,0px));width:36px;z-index:0;opacity:0;pointer-events:none;transform:translateY(calc(var(--alt,0)*-1px));transition:transform 1.2s linear,opacity .9s}
+.rdy #rk{opacity:1}.burn #rk{z-index:4}.burn #rk svg{animation:vib .1s infinite alternate}
+@keyframes vib{from{transform:translateX(-.8px)}to{transform:translateX(.8px)}}
+.fl{transform:scaleY(0);transform-box:fill-box;transform-origin:50% 0}.burn #rk .fl{animation:flick .1s infinite alternate}
+@keyframes flick{from{transform:scaleY(.85)}to{transform:scaleY(1.2)}}
+#intro{position:fixed;inset:0;z-index:30;overflow:hidden;cursor:pointer;transition:opacity .9s;background:linear-gradient(180deg,#040820,#0c1650 55%,#2a2a72 82%,#c9785a)}
+#intro.out{opacity:0;pointer-events:none}
+.ig{position:absolute;top:16%;left:0;right:0;text-align:center;color:#fff;animation:ti 4.2s ease forwards}
+.ti{font:700 40px Georgia,serif}.su{opacity:.75;margin-top:6px;font-size:14px}
+@keyframes ti{0%{opacity:0;transform:translateY(10px)}20%,70%{opacity:1;transform:none}100%{opacity:0}}
+#ir{position:absolute;left:50%;bottom:100px;width:56px;margin-left:-28px;animation:lift 3.3s cubic-bezier(.55,0,1,.7) 1.1s forwards}
+#ir .fl{animation:flick .1s infinite alternate .8s}
+@keyframes lift{0%{transform:translateY(0)}6%{transform:translate(1px,-2px)}12%{transform:translate(-1px,-4px)}100%{transform:translateY(-140vh)}}
+.gd{position:absolute;left:0;right:0;bottom:0;height:100px;background:#0a1236}
+.pad{position:absolute;left:50%;bottom:98px;width:130px;height:8px;margin-left:-65px;border-radius:4px;background:#1b2457}
+.sm i{position:absolute;bottom:100px;left:50%;width:110px;height:80px;margin-left:-55px;border-radius:50%;background:rgba(225,232,255,.4);filter:blur(14px);opacity:0;animation:smk 3s ease-out 1.2s forwards}
+.sm i:nth-child(2){--x:-90px;animation-delay:1.5s}.sm i:nth-child(3){--x:90px;animation-delay:1.8s}
+@keyframes smk{0%{opacity:0;transform:scale(.3)}25%{opacity:.8}100%{opacity:0;transform:translate(var(--x,0),-20px) scale(2.6)}}
+
+#tm{text-align:center}#tm .row{text-align:left}.tt{font:700 46px/1 Georgia,serif;margin:12px 0}
+.ps{display:flex;gap:6px;justify-content:center;margin-bottom:6px}.ps button{border:1px solid var(--ln);background:none;border-radius:20px;padding:5px 14px}.ps .on{background:#aab6ff;color:#0a1030}
+.und{border:1px solid var(--ln);background:none;border-radius:10px;padding:3px 12px}
+.c.ex{outline:2px solid #ffd84d}
+.t{position:relative}
+.hm{position:absolute;right:26px;top:-44px;width:44px;height:68px;transform-origin:50% 0;pointer-events:none;z-index:3;opacity:0;animation:hm .95s forwards;filter:drop-shadow(0 4px 6px rgba(0,0,0,.45))}
+@keyframes hm{0%{transform:rotate(-95deg);opacity:0}8%{opacity:1}38%{transform:rotate(-95deg)}55%{transform:rotate(0)}62%{transform:rotate(-8deg)}70%{transform:rotate(0)}85%{opacity:1}100%{transform:rotate(0);opacity:0}}
+.hit{animation:brk .95s forwards}
+@keyframes brk{0%,56%{transform:none;opacity:1}60%{transform:translateX(-7px) scale(.97)}66%{transform:translateX(6px) scale(.97)}72%{transform:scale(.97);opacity:1}100%{transform:scale(.55) rotate(-4deg);opacity:0}}
+.hit::after{content:"";position:absolute;inset:0;border-radius:16px;pointer-events:none;background:radial-gradient(circle at 78% 20%,#ffe08a,transparent 60%);opacity:0;animation:fl .95s forwards}
+@keyframes fl{0%,54%{opacity:0}58%{opacity:1}75%,100%{opacity:0}}
+#pl{position:fixed;top:16vh;left:0;width:165px;z-index:25;pointer-events:none;display:none;filter:drop-shadow(0 8px 18px rgba(170,182,255,.45))}
+.mail #pl{display:block;animation:fly 4.8s linear forwards}
+#pl>svg{width:165px;display:block;animation:bobp 1.4s ease-in-out infinite alternate}
+@keyframes bobp{to{transform:translateY(6px)}}@keyframes fly{from{transform:translateX(-180px)}to{transform:translateX(calc(100vw + 40px))}}
+.pe{position:absolute;left:50%;top:48px;width:42px;margin-left:-21px;animation:pe 4.8s forwards}.pe svg{display:block;width:100%}
+@keyframes pe{0%,47%{opacity:1}48%,100%{opacity:0}}
+#ml{position:fixed;left:50%;top:calc(16vh + 48px);width:96px;margin-left:-48px;z-index:25;opacity:0;cursor:pointer;text-align:center;transform-origin:50% 0;display:none}
+.mail #ml{display:block;animation:dropm 2.1s cubic-bezier(.3,.7,.3,1) 2.3s forwards}
+@keyframes dropm{0%{opacity:1;transform:scale(.4) rotate(-6deg)}50%{transform:translateY(22vh) scale(.9) rotate(5deg)}78%{transform:translateY(26vh) scale(1) rotate(-3deg)}100%{opacity:1;transform:translateY(27vh) scale(1)}}
+.mi svg{width:84px;display:block;filter:drop-shadow(0 8px 14px rgba(0,0,0,.45))}
+.mail .mi{animation:bob 2.2s ease-in-out 5s infinite alternate}@keyframes bob{to{transform:translateY(-7px)}}
+.mt{margin-top:8px;font:600 13px system-ui,sans-serif;color:#fff;background:rgba(18,27,66,.88);border:1px solid var(--ln);border-radius:20px;padding:3px 12px;white-space:nowrap;display:inline-block}
+#lt{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(4,8,32,.8);backdrop-filter:blur(6px)}
+.open #lt{display:flex}
+.lc{width:100%;max-width:440px;max-height:88vh;overflow:auto;border-radius:22px;padding:24px;background:rgba(22,32,82,.97);border:1px solid rgba(170,182,255,.35);animation:lo .6s ease}
+@keyframes lo{from{opacity:0;transform:translateY(24px) scale(.9)}}
+.lh{font:700 28px Georgia,serif;margin:6px 0 14px}
+.lc blockquote{margin:0 0 16px;padding:4px 0 4px 14px;border-left:4px solid #ffd166;font:italic 20px/1.4 Georgia,serif}
+.lc p{margin:0 0 12px}.sg{font-style:italic;color:#ffd166}.lb{margin-top:12px}
+.lbtn{display:block;margin:0 auto 12px;border:1px solid #aab6ff;background:none;color:#aab6ff;border-radius:20px;padding:6px 16px;font-weight:600}
+.lrow{display:flex;gap:8px;justify-content:center;margin:0 auto 12px}.lrow .lbtn{margin:0}
+</style></head><body><div id="sky"><div class="moon"></div><div id="st"></div><svg class="hills" viewBox="0 0 400 130" preserveAspectRatio="none"><path d="M0 70Q80 30 170 62T400 48V130H0Z" fill="#101a4a"/><path d="M0 98Q110 64 220 92T400 80V130H0Z" fill="#0a1236"/></svg></div><main id="app"></main><nav class="nav"><div id="nv"></div></nav><div id="rk"></div><div id="pl"></div><div id="ml" data-a="letter"></div><div id="lt"></div><div id="intro"><div class="ig"><div class="ti">GATE 2027</div><div class="su">Launch sequence started</div></div><div class="gd"></div><div class="pad"></div><div class="sm"><i></i><i></i><i></i></div><div id="ir"></div></div>
+<script>
+const N=58,LN=34,EX=57,START=new Date(2026,11,21);
+const SECME=[[0,3,'Engineering Mechanics + Materials'],[4,13,'Applied Mechanics and Design'],[14,20,'Manufacturing and Industrial Engg'],[21,25,'Fluid Mechanics'],[26,29,'Thermodynamics'],[30,31,'Heat Transfer'],[32,33,'Thermal Systems and Wrap-up']];
+const SECAE=[[0,9,'Flight Mechanics and Space Dynamics'],[10,18,'Aerodynamics'],[19,26,'Structures'],[27,32,'Propulsion'],[33,33,'Wrap-up']];
+const SECMA=[[0,3,'Linear Algebra'],[4,10,'Calculus'],[11,17,'Differential Equations'],[18,22,'Complex Variables'],[23,27,'Probability and Statistics'],[28,31,'Numerical Methods'],[32,33,'Mixed PYQ sets']];
+const ME=['FBD, equilibrium, trusses, frames','Friction, centroid, moment of inertia, virtual work','Kinematics, work-energy, impulse-momentum · Materials: crystal structure, defects','Phase diagrams, Fe–C, TTT, heat treatment, properties, alloys, polymers, composites','Stress, strain, elastic constants, thermal stress','Mohr’s circle, principal stresses, thin cylinders','SFD/BMD, bending and shear stress','Beam deflection and torsion','Euler columns, strain energy, failure theories','Theory of Machines: DOF, mechanisms, velocity and acceleration analysis','Gears, gear trains, cams, flywheel','Balancing, governors, gyroscope · Vibrations: free and damped','Vibrations: forced, transmissibility, critical speed','Machine Design: static and fatigue loads, shafts, keys, bolts, springs, bearings, brakes','Casting: pattern, gating, riser, solidification, defects','Welding: arc, gas, resistance, solid-state, HAZ, defects','Metal forming: rolling, forging, extrusion, drawing, sheet metal','Machining: Merchant theory, forces, Taylor tool life, economics','Non-traditional machining, powder metallurgy, additive manufacturing','Metrology: limits, fits, tolerances, gauges · CNC/NC, CAM','Forecasting, EOQ, PERT/CPM, LPP, transportation, assignment, scheduling','Properties, statics, manometry, buoyancy','Kinematics, Bernoulli, control volume, momentum equation','Pipe flow, Moody chart, losses, boundary layer','Dimensional analysis, similitude, flow measurement','Turbomachines: pumps, Pelton/Francis/Kaplan, cavitation + fluid PYQs','Zeroth and first law, work, heat, flow processes','Second law, entropy, availability','Pure substances, steam tables, ideal gas, Maxwell relations','Power cycles: Rankine, Brayton, Otto, Diesel','Conduction: steady, fins, transient lumped','Convection, radiation, heat exchangers (LMTD, NTU)','Refrigeration, psychrometrics, IC engines, steam nozzles','ME checklist: every section, formula sheet, ME PYQ set'];
+const AE=['ISA, airspeeds (IAS, EAS, TAS), forces and moments','Drag polar, level flight, power required and available','Climb, glide, range and endurance (jet and propeller)','Take-off, landing, turns, V-n diagram, ceiling','Longitudinal static stability, neutral point, static margin','Trim, control surfaces, hinge moments, stick-free stability','Lateral-directional stability, dynamic modes (phugoid, short period, Dutch roll)','Space: two-body problem, Kepler laws, orbital elements, energy','Space: orbit transfers (Hohmann, plane change), escape velocity','Space: rocket equation, staging, attitude basics + FM/SD PYQs','Continuity, momentum, Bernoulli, stream function, potential flow','Elementary flows, circulation, Kutta–Joukowski, Kutta condition','Thin airfoil theory, airfoil characteristics','Finite wings: lifting line, induced drag, high-lift devices','Boundary layers, Blasius, transition, separation','Compressible flow: isentropic relations, normal shock','Nozzle flow, oblique shock, Prandtl–Meyer expansion','Fanno and Rayleigh flow, supersonic airfoils, wind tunnels','Aerodynamics PYQs and mixed problems','Stress–strain, Mohr’s circle, failure theories','Beam bending, shear flow, shear centre','Thin-walled sections, semi-monocoque structures','Torsion of open and closed sections','Buckling of columns and plates','Energy methods, Castigliano, indeterminate structures, trusses','Structural vibrations, flutter, divergence, fatigue','Structures PYQs and mixed problems','Brayton cycle, turbojet, turbofan, ramjet thrust','Efficiencies, specific thrust, TSFC, performance','Inlets, axial and centrifugal compressors','Combustors and turbines, velocity triangles','Nozzles, afterburner, engine matching','Rockets: nozzle theory, thrust coefficient, Isp, propellants','AE checklist: every section, formula sheet, AE PYQ set'];
+const MA=['Matrices, determinants','Rank, inverse, linear systems','Eigenvalues and eigenvectors','Cayley–Hamilton, diagonalisation, vector spaces, LU','Limits, continuity, differentiability','Mean value theorems, Taylor series','Partial derivatives, maxima and minima','Single integrals, Beta-Gamma','Double and triple integrals','Gradient, divergence, curl','Green, Stokes, Gauss theorems','First-order ODEs: separable, exact, linear','Bernoulli, Clairaut, non-linear first order','Second-order linear, constant coefficients','Cauchy–Euler, variation of parameters','Laplace transforms','Initial and boundary value problems','Heat, wave, Laplace equations','Complex numbers, analytic functions','Cauchy–Riemann, harmonic functions','Cauchy integral theorem and formula','Taylor and Laurent series','Residues and contour integrals','Basic probability, conditional, Bayes','Random variables, expectation, variance','Binomial and Poisson distributions','Normal, exponential, uniform distributions','Mean, median, mode, SD, sampling','Roots: bisection, Newton–Raphson, secant','Gauss elimination, LU, iterative methods','Interpolation and numerical differentiation','Simpson, trapezoidal, Euler, Runge–Kutta','Mixed PYQs: linear algebra, calculus, DE','Mixed PYQs: complex variables, probability, numerical'];
+const RME=['Engineering Mechanics, Materials, Strength of Materials','Theory of Machines, Vibrations, Machine Design','Casting, welding, metal forming','Machining, metrology, non-traditional, Industrial Engg','Fluid Mechanics and machinery','Thermodynamics and power cycles','Heat transfer, refrigeration, IC engines','ME weakest sections and formula sheets','ME PYQs: last 10 years, timed'];
+const RAE=['Flight performance and stability','Space dynamics and dynamic stability','Incompressible aerodynamics','Compressible aerodynamics','Structures: bending, shear, torsion','Structures: buckling, energy, aeroelasticity','Air-breathing propulsion','Rocket propulsion and formula sheets','AE PYQs: last 10 years, timed'];
+const PN={L:'Learn',R:'Revision round',M:'Mock tests',W:'Final weak topics',F:'Light revision',X:'GATE day'};
+const ph=i=>i<LN?'L':i<43?'R':i<54?'M':i==54?'W':i<57?'F':'X',mk=i=>(i-43)%2==0?'ME':'AE';
+const sec=(a,i)=>(a.find(x=>i>=x[0]&&i<=x[1])||[0,0,''])[2];
+const $=s=>document.querySelector(s),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dt=i=>new Date(2026,11,21+i),WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],ds=i=>dt(i).toLocaleDateString('en-IN',{day:'numeric',month:'short'});
+const f=m=>String(m/60|0).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+const nw=new Date(),NM=nw.getHours()*60+nw.getMinutes(),TD=Math.round((new Date(nw.getFullYear(),nw.getMonth(),nw.getDate())-START)/864e5),CD=Math.min(N-1,Math.max(0,TD));
+const CL={1:[[720,780]],2:[[720,780]],3:[[720,780],[900,990]],4:[[900,990]]};
+let S={done:{},links:{},notes:{},sy:{},fm:{},my:{},mailDay:'',day:null,tab:'today',sub:'me'};
+try{Object.assign(S,JSON.parse(localStorage.getItem('gate27b')||'{}'))}catch(e){}
+if(S.day==null)S.day=CD;
+const save=()=>{try{localStorage.setItem('gate27b',JSON.stringify(S))}catch(e){}};
+const tk=(k,kind,m,t,s,l)=>({k,kind,m,t,s,l});
+function tasks(i){const p=ph(i),j=i-LN,L=p=='L';
+ if(L||p=='R'){const w=L?'study':'revision';return[
+ tk('rv','rv',30,'Recall yesterday’s formulas','5 min from memory, then skim your sheet'),
+ tk('ma','ma',60,L?'Engineering Maths practice':'Maths PYQs (timed)',L?MA[i]:['Linear algebra + calculus','DE + complex variables','Probability + numerical'][j%3]),
+ tk('me','me',120,'ME '+w,L?ME[i]:RME[j]),
+ tk('me1','me',60,'ME one-shot lecture (1 hr)',L?'Watch the part that matches today’s topic':'Re-watch your weakest part',1),
+ tk('meq','me',60,'ME practice and PYQs','Questions on today’s ME topic'),
+ tk('ae','ae',120,'AE '+w,L?AE[i]:RAE[j]),
+ tk('ae1','ae',60,'AE one-shot lecture (1 hr)',L?'Watch the part that matches today’s topic':'Re-watch your weakest part',1),
+ tk('aeq','ae',60,'AE practice and PYQs','Questions on today’s AE topic'),
+ tk('wa','wa',45,'WhatsApp questions','Solve the new questions sent today'),
+ tk('nt','rv',45,'Write formula sheet','Key formulas of today’s ME and AE topics'),
+ tk('ts','ts',60,'Mini test and error log','20 mixed MCQs; note every mistake')]}
+ if(p=='M'){const a=mk(i)=='ME';return[
+ tk('rv','rv',30,'Recall formulas','From memory'),
+ tk('ma','ma',60,'Mixed maths PYQs','Timed set'),
+ tk('mk','ts',180,mk(i)+' full mock (3 hr)','Exam conditions, no phone'),
+ tk('an','ts',90,'Analyse the mock','List each mistake and why it happened'),
+ tk('w1',a?'me':'ae',90,mk(i)+' weak topics','Pick from your error log'),
+ tk('w2',a?'ae':'me',90,(a?'AE':'ME')+' weak topics','Pick from your error log'),
+ tk('os','rv',60,'Re-watch one-shot of your weakest topic','',1),
+ tk('wa','wa',45,'WhatsApp questions','Solve the new questions sent today'),
+ tk('nt','rv',45,'Update formula sheet','')]}
+ if(p=='W')return[tk('rv','rv',30,'Recall formulas','From memory'),tk('ma','ma',60,'Maths PYQs','Weak chapters'),tk('w1','me',120,'ME weak topics','From your error log'),tk('w2','ae',120,'AE weak topics','From your error log'),tk('f1','rv',60,'ME formula sheets',''),tk('f2','rv',60,'AE formula sheets',''),tk('wa','wa',45,'WhatsApp questions','Solve the new questions sent today')];
+ if(p=='F')return[tk('f1','rv',60,'ME formula sheets','Read only, no new topics'),tk('f2','rv',60,'AE formula sheets','Read only, no new topics'),tk('ma','ma',30,'Light maths','A few easy PYQs'),tk('wa','wa',30,'WhatsApp questions','Solve the new questions sent today'),tk('rl','ts',30,'Rest: walk, music, sleep early','Rest is part of the plan')];
+ return[tk('x1','rv',30,'Glance at your formula sheet','Nothing new today'),tk('x2','ts',30,'Admit card, ID, light meal, reach early','You are ready')]}
+function plan(i){
+ const d=dt(i),ev=[[465,500,'Breakfast (mess 07:00–09:00)','m'],[780,820,'Lunch (mess 12:30–14:00)','m'],[1020,1040,'Evening snacks (mess 16:30–18:00)','m'],[1200,1240,'Dinner (mess 19:30–21:00)','m'],...((i<LN&&CL[d.getDay()])||[]).map(c=>[c[0],c[1],'Class (fixed)','m cls'])].map(e=>({a:e[0],b:e[1],n:e[2],c:e[3]})).sort((x,y)=>x.a-y.a);
+ let t=360,o=[];const fr=(a,b)=>b-a>=15&&o.push({a,b,n:'Free time',c:'m'});
+ for(const T of tasks(i)){let r=T.m,p=0;
+  while(r>0){const g=ev.find(e=>!e.u&&e.b>t&&e.a<t+r);
+   if(!g){o.push({a:t,b:t+r,T,p});t+=r;r=0}
+   else{const q=g.a-t;if(q>=20){o.push({a:t,b:g.a,T,p});r-=q;p=1}else fr(t,g.a);g.u=1;o.push(g);t=g.b}}
+  const br=T.m>=90?15:5;o.push({a:t,b:t+br,n:br>5?'Tea break':'Short break',c:'m'});t+=br}
+ ev.filter(e=>!e.u&&e.a>=t).forEach(e=>o.push(e));return o}
+const gp=T=>['me','ae','ma','wa'].includes(T.kind)?T.kind:'rv';
+function cnt(g,i){let d=0,t=0;for(let j=i==null?0:i;j<(i==null?N:i+1);j++)for(const T of tasks(j))if(!g||gp(T)==g){t++;if(S.done[j+'.'+T.k])d++}return[d,t]}
+const pc=a=>a[1]?Math.round(a[0]*100/a[1]):0,bar=(p,c)=>`<div class="bar" ${c?`style="--c:var(--${c})"`:''}><i style="width:${p}%"></i></div>`;
+function goals(i){const p=ph(i),j=i-LN,g=(k,l,t,s)=>`<div class="g k-${k}"><small>${l}</small><b>${t}</b><span>${s}</span></div>`;
+ if(p=='L')return g('me','Mechanical',sec(SECME,i),ME[i])+g('ae','Aerospace',sec(SECAE,i),AE[i])+g('ma','Maths',sec(SECMA,i),MA[i]);
+ if(p=='R')return g('me','Mechanical revision',RME[j],'Formulas, notes, PYQs')+g('ae','Aerospace revision',RAE[j],'Formulas, notes, PYQs')+g('ma','Maths','Timed PYQs','Mixed set');
+ if(p=='M')return g('ts',mk(i)+' full mock','3 hours, exam conditions','Then analyse it and fix the weak topics');
+ if(p=='W')return g('ts','Final weak-topic day','Fix your weakest topics','Use the error log, then formula sheets');
+ if(p=='F')return g('rv','Light day','Formula sheets and rest','No new topics. Sleep early.');
+ return g('ts','GATE day','All the best','Admit card, ID, reach early')}
+function trow(x,i){
+ const T=x.T,id=i+'.'+T.k,dn=S.done[id],now=i==TD&&NM>=x.a&&NM<x.b;
+ return `<div class="t k-${T.kind}${dn?' dn2':''}${now?' now':''}" data-id="${id}"><button class="ck" data-a="chk" data-id="${id}" aria-label="Mark done">${dn?'✓':''}</button><div><em>${f(x.a)}–${f(x.b)}${now?' · now':''}${x.p?' · continued':''}</em><b>${T.t}</b>${x.p?'':`<small>${esc(T.s)}</small>`}</div></div>`}
+function todayV(){
+ const i=S.day,d=dt(i),p=ph(i),T=tasks(i),mn=T.reduce((a,x)=>a+x.m,0),q=pc(cnt(null,i)),G=[[0,'Morning',720],[720,'Afternoon',1020],[1020,'Evening',1260],[1260,'Night',2e3]];let gi=-1,h='';
+ for(const x of plan(i)){if(x.T&&S.done[i+'.'+x.T.k])continue;const k=G.findIndex(z=>x.a>=z[0]&&x.a<z[2]);if(k!=gi){gi=k;h+=`<div class="gh">${G[k][1]}</div>`}
+  h+=x.T?(x.p&&0?'':trow(x,i)):`<div class="${x.c}"><span>${f(x.a)}–${f(x.b)}</span><span>${x.n}</span></div>`}
+ return `<div class="dn"><button data-a="go" data-v="${i-1}" ${i<1?'disabled':''} aria-label="Previous day">‹</button><div><b>Day ${i+1} · ${WD[d.getDay()]} ${ds(i)}${i==TD?' (today)':''}</b><span class="pb p-${p}">${PN[p]}</span></div><button data-a="go" data-v="${i+1}" ${i>=N-1?'disabled':''} aria-label="Next day">›</button></div>
+ ${i!=CD?`<button class="jmp" data-a="go" data-v="${CD}">Back to today</button>`:''}
+ <div class="lrow"><button class="lbtn" data-a="letter">Read today’s letter</button><button class="lbtn" data-a="fly">Fly plane</button></div><div class="goals">${goals(i)}</div><div class="card" id="tm">${tinner()}</div>
+ <div class="card"><div class="row"><b>${q}% of today done</b><span class="mu">${(mn/60).toFixed(1)} h planned</span></div>${bar(q)}${i<LN&&CL[d.getDay()]?'<p class="mu">Class today. Study blocks are placed around it.</p>':''}</div>
+ ${h}
+ ${myL(i)}${doneL(i)}<div class="card" style="margin-top:14px"><h2>Notes and WhatsApp questions</h2><textarea data-a="nt" placeholder="Paste today’s questions or write notes here">${esc(S.notes[i]||'')}</textarea></div>`}
+function calV(){
+ const L=[['L','Learn'],['R','Revision'],['M','Mocks'],['F','Light'],['X','GATE']];
+ return `<div class="card"><div class="lg">${L.map(x=>`<span class="p-${x[0]}">${x[1]}</span>`).join('')}</div><p class="mu">Tap a day to open it. The small bar shows how much of that day is ticked.</p></div>`+[[2026,11,'December'],[2027,0,'January'],[2027,1,'February']].map(([y,m,n])=>{
+  const fd=(new Date(y,m,1).getDay()+6)%7,dm=new Date(y,m+1,0).getDate();let c='';for(let k=0;k<fd;k++)c+='<span></span>';
+  for(let dd=1;dd<=dm;dd++){const x=Math.round((new Date(y,m,dd)-START)/864e5);if(x<0||x>=N){c+=`<span class="x">${dd}</span>`;continue}
+   c+=`<button class="c p-${ph(x)}${x==EX?' ex':''}${x==S.day?' sel':''}${x==TD?' td':''}" style="--f:${pc(cnt(null,x))}%" data-a="go" data-v="${x}">${dd}</button>`}
+  return `<div class="card"><h2>${n} ${y}</h2><div class="cal">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(w=>`<small>${w}</small>`).join('')}${c}</div></div>`}).join('')}
+function silV(){
+ const k=S.sub,m={me:[ME,SECME,'Paste syllabus PDF link'],ae:[AE,SECAE,'Paste syllabus PDF link'],ma:[MA,SECMA,'Paste IIT Madras coursework link']}[k],u=S.sy[k]||'';
+ return `<div class="seg">${[['me','Mechanical'],['ae','Aerospace'],['ma','Maths']].map(x=>`<button class="${k==x[0]?'on':''}" data-a="sub" data-v="${x[0]}">${x[1]}</button>`).join('')}</div>
+ <div class="card"><h2>Syllabus</h2><div class="lk"><input data-a="sy" data-id="${k}" value="${esc(u)}" placeholder="${m[2]}">${/^https?:/.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">Open</a>`:''}</div></div>`+
+ m[1].map(([a,b,n])=>{let d=0;for(let j=a;j<=b;j++)if(S.done[j+'.'+k])d++;
+  return `<div class="card"><div class="row"><h2>${n}</h2><span class="mu">${ds(a)}${a<b?' – '+ds(b):''}</span></div>${bar(Math.round(d*100/(b-a+1)),k)}${m[0].slice(a,b+1).map((t,x)=>{const j=a+x,dn=S.done[j+'.'+k];return `<button class="pr${dn?' d':''}" data-a="go" data-v="${j}"><b>Day ${j+1}<small>${ds(j)}</small></b><span>${t}</span><i>${dn?'✓':''}</i></button>`}).join('')}</div>`}).join('')+`<p class="mu">From 24 Jan the plan switches to revision rounds, then full mocks until the exam.</p>`}
+function summary(){const dd=Array.from({length:N},(_,j)=>pc(cnt(null,j))==100).filter(Boolean).length;
+ return `GATE 2027 progress (${ds(CD)})\nOverall: ${pc(cnt())}%\nToday (Day ${CD+1}): ${pc(cnt(null,CD))}%\nME ${pc(cnt('me'))}% · AE ${pc(cnt('ae'))}% · Maths ${pc(cnt('ma'))}% · WhatsApp Qs ${pc(cnt('wa'))}%\nDays fully done: ${dd} of ${N}\nFocus today: ${fmin()} min`}
+function progV(){
+ const g=[['me','Mechanical'],['ae','Aerospace'],['ma','Maths'],['wa','WhatsApp questions'],['rv','Revision and tests']],s=summary(),w=[];
+ for(let j=Math.max(0,CD-6);j<=CD;j++)w.push(j);
+ return `<div class="card"><h2>Last 7 days</h2><div class="wk">${w.map(j=>{const q=pc(cnt(null,j));return `<div><i style="height:${q*0.7}px"></i>${WD[dt(j).getDay()]}</div>`}).join('')}</div></div>
+ <div class="card"><h2>By subject</h2>${g.map(([k,n])=>{const q=pc(cnt(k));return `<div class="row"><span>${n}</span><b>${q}%</b></div>${bar(q,k=='rv'?'rv':k)}`}).join('')}</div>
+ <div class="card"><h2>Send progress</h2><p class="mu">Progress is saved on this phone only. Send a summary on WhatsApp whenever you like.</p><textarea id="sm" readonly>${esc(s)}</textarea><a class="btn" href="https://wa.me/?text=${encodeURIComponent(s)}" target="_blank" rel="noopener">Send on WhatsApp</a><button class="btn g2" data-a="cp">Copy summary</button></div>`}
+function hero(){const pt=Math.min(N-1,Math.max(0,TD)),dl=Math.max(0,EX-TD);
+ return `<div class="hero"><div class="top"><div><div class="big">${dl}</div><span>days to GATE · Tue 16 Feb</span></div><div class="rt"><b>${pc(cnt())}%</b><span>plan done</span></div></div>
+ <div class="tl"><i class="s1" style="flex:34"></i><i class="s2" style="flex:23"></i><i class="s3" style="flex:1"></i><u style="left:${(pt+.5)*100/N}%"></u></div>
+ <div class="tll"><span style="flex:34">Learn · 21 Dec–23 Jan</span><span style="flex:24">Revise + mocks · 24 Jan–15 Feb</span></div></div>`}
+function render(){
+ const T=[['today','','Today'],['cal','','Calendar'],['sil','','Syllabus'],['pg','','Progress']];
+ $('#app').innerHTML=hero()+(S.tab=='today'?todayV():S.tab=='cal'?calV():S.tab=='sil'?silV():progV());
+ $('#nv').innerHTML=T.map(t=>`<button class="${S.tab==t[0]?'on':''}" data-a="tab" data-v="${t[0]}">${t[2]}</button>`).join('');save()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
+ if(a=='cp'){const t=summary();try{navigator.clipboard.writeText(t).then(()=>b.textContent='Copied ✓')}catch(x){$('#sm').select()}return}
+ if(a=='tab'){S.tab=b.dataset.v}else if(a=='go'){S.day=Math.min(N-1,Math.max(0,+b.dataset.v));S.tab='today'}else if(a=='sub')S.sub=b.dataset.v;
+ else if(a=='chk'){const id=b.dataset.id,el=b.closest('.t');if(el&&!el.classList.contains('hit')){el.classList.add('hit');el.insertAdjacentHTML('beforeend',HM);setTimeout(()=>{S.done[id]=1;render()},950)}return}else if(a=='undo'){delete S.done[b.dataset.id]}else return;
+ render();if(a=='tab'||a=='go')scrollTo(0,0)});
+document.addEventListener('change',e=>{const t=e.target,a=t.dataset.a;
+ if(a=='lnk')S.links[t.dataset.id]=t.value.trim();else if(a=='nt')S.notes[S.day]=t.value;else if(a=='sy')S.sy[t.dataset.id]=t.value.trim();else return;render()});
+const RK='<svg viewBox="0 0 40 112"><g class="fl"><path d="M14 76Q20 114 26 76Z" fill="#ffb347"/><path d="M17 76Q20 100 23 76Z" fill="#fff4c2"/></g><path d="M20 2C30 16 31 40 29 76H11C9 40 10 16 20 2Z" fill="#e8edf8"/><path d="M20 2C24 8 26 14 27 21H13C14 14 16 8 20 2Z" fill="#d1495b"/><circle cx="20" cy="40" r="5" fill="#243a9a" stroke="#9fb3ff" stroke-width="1.5"/><path d="M11 58L2 82L11 76ZM29 58L38 82L29 76Z" fill="#d1495b"/><rect x="15" y="76" width="10" height="4" fill="#8b95b3"/></svg>';
+const HM='<svg class="hm" viewBox="0 0 40 64"><rect x="17.5" y="0" width="5" height="44" rx="2" fill="#c08a4d"/><rect x="3" y="38" width="34" height="18" rx="3" fill="#aeb9d6"/><rect x="3" y="51" width="34" height="5" rx="2" fill="#6f7ba0"/></svg>';
+$('#rk').innerHTML=RK;$('#ir').innerHTML=RK;
+const st=$('#st');for(let k=0;k<70;k++){const e=document.createElement('i'),z=1+Math.random()*2;e.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*85}%;width:${z}px;height:${z}px;animation-delay:${Math.random()*4}s`;st.appendChild(e)}
+for(let k=0;k<16;k++){const e=document.createElement('b');e.style.cssText=`left:${Math.random()*100}%;animation-delay:${Math.random()}s;animation-duration:${.6+Math.random()*.6}s`;st.appendChild(e)}
+const PL='<svg viewBox="0 0 120 40"><path d="M10 16L2 3H14L24 15Z" fill="#d1495b"/><path d="M52 24L38 38H58L78 25Z" fill="#aeb9d6"/><path d="M8 20Q8 14 22 14H92Q116 16 116 22Q116 27 92 27H22Q8 27 8 20Z" fill="#e8edf8"/><path d="M96 16Q112 17 114 21H98Z" fill="#7f8fb8"/><g fill="#243a9a"><circle cx="30" cy="20" r="2"/><circle cx="40" cy="20" r="2"/><circle cx="50" cy="20" r="2"/><circle cx="60" cy="20" r="2"/><circle cx="70" cy="20" r="2"/><circle cx="80" cy="20" r="2"/></g></svg>';
+const EV='<svg viewBox="0 0 60 42"><rect x="1" y="1" width="58" height="40" rx="5" fill="#f4ecd8" stroke="#c9b27a"/><path d="M2 3L30 24L58 3" fill="none" stroke="#c9b27a" stroke-width="2"/><circle cx="30" cy="25" r="5" fill="#d1495b"/></svg>';
+$('#pl').innerHTML=PL+'<span class="pe">'+EV+'</span>';
+$('#ml').innerHTML='<div class="mi">'+EV+'</div><div class="mt">A letter for you</div>';
+const QT=['Small steps taken every single day add up to a mountain climbed.','You do not need a perfect day, only an honest one.','Rank is built in quiet hours that nobody sees.','Be patient with your mind; it is learning even when it feels slow.','Today’s effort is a gift to the person you will be in February.','Hard topics become easy the moment you refuse to skip them.','Consistency beats intensity, and you are being consistent.','Every question you solve is one fewer surprise in the exam hall.','Rest is not the opposite of progress; it is part of it.','You have already come further than you remember.','Calm focus is stronger than panic and long hours.','One clear page of notes is worth more than ten anxious ones.','Mistakes are just a map showing where to learn next.','Trust the plan, and let the plan carry the pressure.','Start with the first small task and momentum will do the rest.','The best preparation is steady, kind to yourself, and never stops.','You are not behind; you are exactly on the path you are building.','A tired mind needs sleep, not guilt.','Focus on the next hour, not the whole mountain.','Courage is opening the book on the days you do not feel like it.','Your future self is cheering for every page you finish today.','Doubt is loud, but discipline is louder.','Learn it once properly and it stays with you for life.','Progress counts even when it is quiet.','Breathe, smile, and solve the next problem.','What you practise daily becomes what you do effortlessly.','A good rank is a collection of ordinary days done well.','You are capable of more than this exam will ever ask.','Finish today with your best effort and let tomorrow take care of itself.','The exam is one day; the discipline you build lasts forever.'];
+const dkey=()=>{const n=new Date();return n.getFullYear()+'-'+(n.getMonth()+1)+'-'+n.getDate()};
+function mailStart(){document.body.classList.remove('mail','open');void document.body.offsetWidth;document.body.classList.add('mail')}
+function letter(){const d=dt(CD);$('#lt').innerHTML=`<div class="lc"><div class="mu">Day ${CD+1} · ${WD[d.getDay()]} ${ds(CD)}</div><h2 class="lh">Good morning, babe</h2><blockquote>${QT[CD%QT.length]}</blockquote><p>I am with you, babe. Feel free to call me whenever you need, and I will help you.</p><p>If you want to add anything to your to-do list, add it. Make today yours.</p><p>Do not worry if this feels hard. I am here with you. Relax, and take rest when you need it.</p><p>Your health matters to me most, more than anything. Take care of yourself.</p><p class="sg">Always with you.</p><div class="lb"><button class="btn" data-a="ltask">Add my own task</button><button class="btn g2" data-a="lclose">Close</button></div></div>`;S.mailDay=dkey();save();document.body.classList.remove('mail');document.body.classList.add('open')}
+function myL(i){const L=S.my[i]||[],act=L.map((x,n)=>x.d?'':`<div class="t k-rv"><button class="ck" data-a="mchk" data-n="${n}" aria-label="Mark done"></button><div><b>${esc(x.t)}</b></div></div>`).join(''),dn=L.map((x,n)=>x.d?`<div class="row"><span>${esc(x.t)}</span><button class="und" data-a="mund" data-n="${n}">Undo</button></div>`:'').join('');
+ return `<div class="card"><h2>Your own tasks</h2><p class="mu">Add anything you want to do today.</p><div class="lk"><input id="mi" placeholder="Type a task" maxlength="120"><button class="btn" data-a="madd">Add</button></div></div>${act}${dn?`<div class="card"><h2>Your finished tasks</h2>${dn}</div>`:''}`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');
+ if(e.target.id=='lt'){document.body.classList.remove('open');return}
+ if(!b)return;const a=b.dataset.a;
+ if(a=='letter')letter();
+ else if(a=='fly')mailStart();
+ else if(a=='lclose')document.body.classList.remove('open');
+ else if(a=='ltask'){document.body.classList.remove('open');S.tab='today';S.day=CD;render();setTimeout(()=>{const m=$('#mi');if(m){m.scrollIntoView({block:'center'});m.focus()}},60)}
+ else if(a=='madd'){const v=$('#mi').value.trim();if(v){(S.my[S.day]=S.my[S.day]||[]).push({t:v,d:0});render()}}
+ else if(a=='mchk'){const el=b.closest('.t');if(el&&!el.classList.contains('hit')){el.classList.add('hit');el.insertAdjacentHTML('beforeend',HM);setTimeout(()=>{S.my[S.day][+b.dataset.n].d=1;render()},950)}}
+ else if(a=='mund'){S.my[S.day][+b.dataset.n].d=0;render()}});
+document.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.id=='mi')document.querySelector('[data-a="madd"]').click()});
+const IN=$('#intro'),rd=()=>{document.body.classList.add('rdy');mailStart()};
+let went=0;const go=()=>{if(went)return;went=1;IN.classList.add('out');rd();setTimeout(()=>IN.remove(),900)};setTimeout(go,3600);IN.onclick=go;
+function doneL(i){const L=tasks(i).filter(T=>S.done[i+'.'+T.k]);if(!L.length)return '';return `<div class="card"><h2>Completed (${L.length} of ${tasks(i).length})</h2>${L.map(T=>`<div class="row"><span>${T.t}</span><button class="und" data-a="undo" data-id="${i}.${T.k}">Undo</button></div>`).join('')}${L.length==tasks(i).length?'<p class="mu">Every task cleared. Rest well.</p>':''}</div>`}
+const TM={tot:1500,rem:1500,run:false,msg:'Start the timer and the rocket lifts off.'};
+const tf=s=>String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function fmin(){return Math.round(((S.fm||{})[CD]||0)/60)}
+function tinner(){return `<div class="row"><h2>Focus timer</h2><span class="mu">${fmin()} min focused today</span></div><div class="tt" id="tt">${tf(TM.rem)}</div><div class="ps">${[25,50,90].map(m=>`<button class="${TM.tot==m*60?'on':''}" data-a="tset" data-v="${m}">${m} min</button>`).join('')}</div><div><button class="btn" data-a="tgo">${TM.run?'Pause':TM.rem<TM.tot?'Resume':'Start booster'}</button><button class="btn g2" data-a="trs">Reset</button></div><p class="mu">${TM.msg}</p>`}
+const tdraw=()=>{const t=$('#tm');if(t)t.innerHTML=tinner()};
+const alt=p=>$('#rk').style.setProperty('--alt',Math.round(p*innerHeight*.6));
+function com(){S.fm[CD]=(S.fm[CD]||0)+(Date.now()-TM.t0)/1000;TM.t0=Date.now();save()}
+function stop(){clearInterval(TM.h);TM.run=false;document.body.classList.remove('burn')}
+function tick(){TM.rem=Math.max(0,Math.round((TM.end-Date.now())/1000));const t=$('#tt');if(t)t.textContent=tf(TM.rem);alt(1-TM.rem/TM.tot);if(TM.rem<=0){com();stop();TM.rem=TM.tot;TM.msg='Orbit reached. Take a proper break.';setTimeout(()=>alt(0),3500);tdraw()}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a;
+ if(a=='tset'&&!TM.run){TM.tot=TM.rem=+b.dataset.v*60;tdraw()}
+ else if(a=='tgo'){if(TM.run){com();stop();TM.msg='Paused. The rocket holds its altitude.'}else{TM.end=Date.now()+TM.rem*1000;TM.t0=Date.now();TM.run=true;TM.msg='Booster firing. Stay with it.';document.body.classList.add('burn');TM.h=setInterval(tick,500)}tdraw()}
+ else if(a=='trs'){if(TM.run)com();stop();TM.rem=TM.tot;TM.msg='Start the timer and the rocket lifts off.';alt(0);tdraw()}});
+render();
+</script></body></html>
